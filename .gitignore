@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Local databases and uploads (optional for deployment)
+*.db-journal
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment variables
+.env
